@@ -137,7 +137,7 @@ Milestones are progress checks, not polished submissions. The milestone portion 
 | Tue Oct 6 (Week 7) | **Paper skeleton** renders to PDF with a managed `.bib`, at least three real citations, and a first figure or approved equivalent |
 | Thu Oct 15 (Week 8) | **Professional materials**: CV and minimal website both render; public deployment and a public CV link are optional |
 | Mon Nov 9, 7:00 PM (Week 12) | **First real result** (moved from November 5): one real result from your own project, in a paper that renders end-to-end. A table or figure of your data, a first estimate, coded texts, a replication, or a written section citing your bibliography all count |
-| Thu Dec 3 (Week 15) | **Repository check** (moved from November 19): pipeline runs end-to-end from a clean clone. A good-faith complete attempt may correct reproducibility problems identified by this check through Friday, December 11 without penalty. |
+| Fri Dec 4, 5:00 PM | **Repository check** (moved from November 19): pipeline runs end-to-end from a clean clone. A good-faith complete attempt may correct reproducibility problems identified by this check through Friday, December 11 without penalty. |
 | Mon Dec 14, 2:00–4:00 PM | Exam period: **final practical** (~35–40 min, AI required) + **presentation** (revealjs, from your repo); final paper, repository, dashboard or approved alternative, AI-use statement, and **updated CV + website** due |
 
 ---
@@ -253,7 +253,7 @@ Thanksgiving week.
 
 ### Week 15 (December 1, 3): Topic Classification; RAG and Project Work
 
-Tuesday covers topic classification: defining categories, classifying a small set of political texts with a generative model and the specialized Jev decision model, and checking both against human labels. Thursday gives a brief retrieval-augmented generation demonstration, then turns to supervised work on your paper with immediate feedback from Amanda and me. We close with privacy, cost, and reproducibility. The diagnostic repository check is due Thursday. Office hours this week and next are project clinics for the paper.
+Tuesday covers topic classification: defining categories, classifying a small set of political texts with a generative model and the specialized Jev decision model, and checking both against human labels. Thursday gives a brief retrieval-augmented generation demonstration, then turns to supervised work on your paper with immediate feedback from Amanda and me. We close with privacy, cost, and reproducibility. The diagnostic repository check is due Friday, December 4, at 5:00 PM. Office hours this week and next are project clinics for the paper.
 
 ---
 
